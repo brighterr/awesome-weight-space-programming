@@ -134,6 +134,7 @@ These methods train a weight generator. They should not be conflated with a gene
 
 - **[HyperNetworks](https://arxiv.org/abs/1609.09106)** — David Ha, Andrew Dai, Quoc V. Le. **2016 preprint.** Uses one network to generate the weights of another, trained end-to-end. A foundational comparison for any claim about generating networks rather than optimizing each target independently.
 - **[Parameter Prediction for Unseen Deep Architectures](https://arxiv.org/abs/2110.13100)** — Boris Knyazev et al. **NeurIPS 2021.** Predicts parameters from architecture graphs and introduces DeepNets-1M, providing a learned alternative to direct construction. [Code and dataset tools](https://github.com/facebookresearch/ppuda).
+- **[Program-as-Weights: A Programming Paradigm for Fuzzy Functions](https://arxiv.org/abs/2607.02512)** — Wentao Zhang et al. **NeurIPS 2026.** Trains a neural compiler to generate LoRA adapters that edit a frozen interpreter’s weights based on a natural-language function description. [Code](https://github.com/programasweights/programasweights-python) · [Demo](https://programasweights.com/).
 
 ## Networks that process weights
 
