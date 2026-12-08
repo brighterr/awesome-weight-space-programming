@@ -119,6 +119,7 @@ Early community projects are listed separately from the originating reports. Des
 | [WSPBench](https://github.com/alexcarterhq/wspbench) | A research preview separating unaided, weight-analysis, and instrumented conditions; public CPU replay of saved submissions. | The published pilot covers the unaided condition on small constructed circuits. Replay does not rerun model inference. |
 | [Beyond Math](https://github.com/Unjuno/beyond-math-weight-space-programming) | Audit of released editing traces and paired non-math probes of base and edited checkpoints. | Separates author benchmark records from small local probes; does not reproduce the original editing search. |
 | [Weight-Space Programming for the Social Safety Net](https://github.com/ctrimm/weight-space-programming) | Construction of networks implementing stipulated piecewise-linear formulas, with protocols and trained comparators. | Simplified formula experiments, not operational benefit calculators or evidence about full eligibility decisions. |
+| [Bench-DoReMi: Can LLMs Repair Domain Models with Missing Information?](https://arxiv.org/abs/2612.04093) | Lang Gao et al., 2026 preprint. 65 faulty domain classifiers for testing whether LLM weight edits remove a targeted fault while keeping accuracy on other inputs; labeled examples, tool access and fault disclosure are varied. [Code and data](https://github.com/HeartyHaven/Bench-DoReMi). | Small classifiers (ResNet-18, DistilBERT, small MLP) with constructed faults; one run per editor and condition. |
 
 ## Programs to transformer weights
 
